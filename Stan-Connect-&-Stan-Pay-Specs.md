@@ -133,7 +133,7 @@ Content-Type: application/json
 
 The Stan Connect Link **MUST** be a button.
 
-![[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_button.png|alt=Stan Connect Button]]
+[[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_button.png|alt=Stan Connect Button]]
 
 The text **MUST** be `Se connecter avec Stan`.
 The logo **MUST** appear to the left.
@@ -147,11 +147,11 @@ Stan Connect Link **MUST** appear in the login page when the User is not logged 
 - It **MUST** appear at the top
 - It **MUST** be on top of a text `— Ou se connecter manuellement —`
 
-![[Pasted image 20230401115127.png]]
+[[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_login.png|alt=Stan Connect in Login Page]]
 
 Stan Connect Link **MUST** appear in the checkout page where the User fills his information.
 
-![[Pasted image 20230401115232.png]]
+[[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_checkout.png|alt=Stan Connect in checkout Page]]
 
 ### Stan Connect redirect
 
@@ -195,7 +195,7 @@ Content-Type: application/json
 
 If it returns HTTP Status 200, it **MUST** display a message saying that the configuration is OK. Otherwise it **MUST** display that the configuration is not OK.
 
-![[Pasted image 20230418124458.png]]
+[[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_conf.png|alt=Stan Connect conf]]
 
 # Stan Pay integration
 

@@ -133,7 +133,7 @@ Content-Type: application/json
 
 The Stan Connect Link **MUST** be a button.
 
-![[Pasted image 20230401114121.png]]
+![[https://raw.githubusercontent.com/stan-business/stan/main/img/stan_connect_stan_pay/stan_connect_button.png|alt=Stan Connect Button]]
 
 The text **MUST** be `Se connecter avec Stan`.
 The logo **MUST** appear to the left.

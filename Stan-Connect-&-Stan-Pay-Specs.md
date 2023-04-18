@@ -5,15 +5,25 @@ Specs for developping Stan Connect & Stan Pay extension for any architecture usi
 # Glossary
 
 **Account** : this is the Stan account that possess API credentials for Stan Connect and Stan Pay
+
 **Merchant** : this is the maintainer of the Website
+
 **Order** : this is the order created by the User in the Website
+
 **Stan App** : this is the application providing Stan services to customers 
+
 **Stan Connect** : this is the extension allowing User to connect into the Website
+
 **Stan Connect Link** : this is the link that triggers the authorization process, it is displayed as a button
+
 **Stan Pay** : this is the gateway extension that implements the payment with Stan
+
 **Stan Service** : this is the backend services of Stan
+
 **Stan User Agent** : Stan App sets a custom user-agent in order to identify when the User is browsing the Website using Stan App. Example of user-agent `Mozilla/5.0 (Linux; Android 12; XQ-AT51 Build/58.2.A.7.93; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/108.0.5359.128 Mobile Safari/537.36 StanApp/1.0.0-128017 (WebView)`
+
 **User** : this is a user browsing the Website using Stan App
+
 **Website** : this is the website where Stan Connect and Stan Pay are implemented
 
 # Stan Connect integration
